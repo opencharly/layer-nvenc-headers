@@ -13,7 +13,7 @@ owning skill projected into the marketplace corpus. The gap is recorded against
 Canonical files:
 
 - `charly.yml` — the `nvenc-headers:` candy entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
@@ -48,4 +48,4 @@ Canonical files:
 - The authoritative rulebook is the umbrella `AGENTS.md` in
   `opencharly/opencharly` and `charly/AGENTS.md` in the charly repo — read it
   before landing.
-- Release history lives in `CHANGELOG/`.
+- History is `git log`: one squash commit per PR, at its CalVer tag.
