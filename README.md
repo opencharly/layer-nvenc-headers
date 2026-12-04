@@ -44,7 +44,7 @@ The headers are present at build time only; they are not needed at runtime.
 
 - `charly.yml` — the `nvenc-headers:` candy entity: the `distro:` package arm
   and the `plan:` `check:` assertions.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
